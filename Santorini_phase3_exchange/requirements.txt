@@ -1,4 +1,0 @@
-numpy
-pytest
-python-docx
-matplotlib
